@@ -44,7 +44,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.1",
     "d3-force": "^3.0.0",
-    "parse5": "^8.0.1",
+    "parse5": "^8.1.1",
     "zod": "^4.0.0"
   },
   "devDependencies": {
